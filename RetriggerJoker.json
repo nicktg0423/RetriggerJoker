@@ -1,0 +1,15 @@
+{
+    "id": "RetriggerJoker",
+    "name": "RetriggerJoker",
+    "display_name": "RetriggerJoker",
+    "author": ["NickTG"],
+    "description": "Adds the Retrigger Deck: every time a Joker's effect fires, it has a chance to fire again, and that can chain up to 10 times. Chance and Oops! All 6s are set in the config and read when a run starts.",
+    "prefix": "rtj",
+    "main_file": "RetriggerJoker.lua",
+    "priority": 0,
+    "badge_colour": "0047AB",
+    "version": "0.2.5",
+    "dependencies": [
+        "Steamodded (>=1.0.0~BETA-1620a)"
+    ]
+}
